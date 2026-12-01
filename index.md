@@ -52,10 +52,10 @@ Some of the things that help my existence are in the following pictures.
   const images = sliderContainer.children;
   const totalImages = images.length;
   const footnotes = [
-    "This is a boulder problem I love called 'There is no spoon' in Ticino, Switzerland.",
-    "Souvenir of nice times of collaboration with Mingkun Liu.",
-    "Some vegetables we planted in my hometown's community garden on a sunny winter.",
-    "A beautiful calçotada.",
+    "'There is no spoon', a boulder in Ticino, Switzerland.",
+    "Souvenir of nice times with Mingkun Liu.",
+    "Some vegetables at our community garden on a sunny winter.",
+    "A calçotada.",
     "This place."
   ];
   let currentIndex = 0;
@@ -80,4 +80,4 @@ Some of the things that help my existence are in the following pictures.
 </script>
 
 # E-mail
-david[dot]fisaccamara[at]math[dot]ethz[dot]ch
+david.fisaccamara@math.ethz.ch
