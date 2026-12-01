@@ -5,7 +5,12 @@
 
 <header class="hover smooth site-header">
   <div class="header-inner">
-    <div class="site-title">{{ site.title | escape }}</div>
+    <div class="site-brand">
+      <div class="site-title">{{ site.title | escape }}</div>
+      {%- if site.subtitle %}
+      <div class="site-subtitle">{{ site.subtitle | escape }}</div>
+      {%- endif %}
+    </div>
     <div class="header-menus">
       {% include menu.html menu=site.navigation %}
       {% include menu.html menu=site.external %}
