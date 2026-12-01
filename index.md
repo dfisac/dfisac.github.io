@@ -80,4 +80,4 @@ Some of the things that help my existence are in the following pictures.
 </script>
 
 # E-mail
-d.fisac2@gmail.com
+david[dot]fisaccamara[at]math[dot]ethz[dot]ch
