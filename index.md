@@ -12,7 +12,7 @@ layout: page
     <p>In 2025, I obtained my PhD under the co-supervision of <a href="https://mat.uab.cat/~fbalacheff/"> Florent Balacheff</a> at Universitat Autònoma de Barcelona and <a href="https://homeweb.unifr.ch/parlierh/pub/">Hugo Parlier</a> at the University of Luxembourg. Before, I completed my Pure Mathematics MSc at Imperial College London under the supervision of Marie-Amélie Lawn.</p>
     <p> Here is my <a href="/CV.pdf" class="image fit">CV</a>.</p>
   </div>
-  <img class="home-photo" src="/jopeto.jpg" alt="Photo of David Fisac">
+  <img class="home-photo" src="/perfil.jpg" alt="Photo of David Fisac">
 </div>
 
 
