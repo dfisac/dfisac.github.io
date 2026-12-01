@@ -30,11 +30,24 @@ body > header.site-header {
   white-space: nowrap;
 }
 
+/* Email under the name. width: 0 keeps it from widening the name block,
+   so the menu can stay on the same row; the text just runs on to the right
+   underneath the menu. */
+.site-subtitle {
+  width: 0;
+  white-space: nowrap;
+  margin-top: .25em;
+  font-size: .95em;
+  letter-spacing: .02em;
+  color: light-dark(#34536b, #b9cde0);
+}
+
 .header-menus {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: .3em 1em;
+  align-self: flex-start;  /* line up with the name, not the email */
 }
 
 .header-menus nav {
@@ -92,6 +105,13 @@ img.home-photo {
 @media (max-width: 640px) {
   .site-title {
     font-size: 2.1em;
+  }
+
+  /* the menu sits on its own row here, so the email can wrap on tiny screens */
+  .site-subtitle {
+    width: auto;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   /* let all menu items (and the mail icon) flow together on one line or two */
