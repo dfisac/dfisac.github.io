@@ -14,6 +14,7 @@ Organised with <a href="https://perso.math.u-pem.fr/long.yusen/index.html">Yusen
 
 # Invited Talks
 
+- **The ∆-seminar**, Dec 2026, Neuchâtel, Switzerland.
 - **Seminari de geometria** at Universitat Autònoma de Barcelona, Nov 2026, Barcelona.
 - **Recent developments in Teichmüler theory** at the MFO, Oct 2026, Oberwolfach, Germany.
 - **Géométrie hyperbolique et surfaces, in honor of Greg McShane** at Université Grenoble Alpes, Sep 2026, Grenoble, France.
